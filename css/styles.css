@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    background-color: green;
+}
+
+.bg-primary {
+    background-color: red
+}
+
+.navbar-nav .nav-link.active {
+    color: red;
+}
+
+main {
+    min-height: 70vh;
+}
+
+.card {
+    border: 3px solid #000;
+}
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+    padding: 1rem 1rem 0 1rem;
+    background-color: blueviolet;
+}
+
+.card-body {
+    background-color: blueviolet;
+}
+
+.project-btn {
+    background-color: coral;
+    border: 3px solid white;
+    color: black
+}
+
+.site-footer {
+    padding: 2rem 0;
+}
